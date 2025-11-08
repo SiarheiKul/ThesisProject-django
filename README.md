@@ -1,0 +1,2 @@
+# ThesisProject-django
+Дипломный проект
