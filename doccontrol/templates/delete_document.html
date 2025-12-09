@@ -1,0 +1,9 @@
+{% block content %}
+<h1>Вы уверены?</h1>
+<p>Вы действительно хотите удалить документ {{ document.type }} {{ document.code }} "{{ document.name }}"?</p>
+<form method="post">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-danger">Да, удалить</button>
+    <a href="{% url 'index' %}" class="btn btn-secondary">Отмена</a>
+</form>
+{% endblock %}
